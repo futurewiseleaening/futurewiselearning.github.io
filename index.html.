@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>FutureWise Learning</title>
+  <meta charset="UTF-8">
+  <meta name="description" content="FutureWise Learning is an online school providing smart, modern, and future-ready education for students.">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+
+<body style="margin:0; font-family: Arial, sans-serif; background:#f4f6f8;">
+
+  <div style="max-width:700px; margin:60px auto; background:white; padding:30px; border-radius:12px; text-align:center; box-shadow:0 0 10px rgba(0,0,0,0.1);">
+
+    <h1 style="color:#2c3e50;">FutureWise Learning</h1>
+
+    <p style="font-size:18px; color:#555;">
+      Smart Learning for a Smarter Future
+    </p>
+
+    <hr style="margin:25px 0;">
+
+    <p style="font-size:16px; color:#333;">
+      FutureWise Learning is an online school focused on modern education,
+      critical thinking, and future-ready skills.  
+      Learn anytime, anywhere with confidence.
+    </p>
+
+    <p style="margin-top:30px; color:green; font-weight:bold;">
+      🌐 Website Live — Admissions Coming Soon
+    </p>
+
+  </div>
+
+</body>
+</html>
